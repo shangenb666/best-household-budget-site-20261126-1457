@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HomeBudget — plan a household budget entirely in your browser: dashboard, transactions, budget planner, savings goals and a 50/30/20 checker.">
+<meta name="theme-color" content="#1d5c43">
+<title>HomeBudget — Household Budget Planner</title>
+<link href="style.css" rel="stylesheet">
+<!-- Script order matters: data.js defines the state, views.js the charts,
+     main.js renders. All three are deferred, so they execute in order. -->
+<script src="data.js" defer></script>
+<script src="views.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<div id="app">
+  <noscript><p style="padding:2rem;font-family:sans-serif">HomeBudget is a working planner, not a static page — it needs JavaScript. Please enable JavaScript and reload.</p></noscript>
+  <p style="padding:2rem;font-family:sans-serif">Your household budget is loading…</p>
+</div>
+</body>
+</html>
